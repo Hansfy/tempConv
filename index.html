@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <form>
+      <h1>Temperature Converter</h1>
+      <div>
+        <label for="tempInput">Masukkan Suhu:</label>
+        <input type="number" id="tempInput" placeholder="Contoh: 25" />
+      </div>
+      <div>
+        <label for="fromUnitSelect">Dari Unit:</label>
+        <select id="fromUnitSelect">
+          <option value="celsius">&#8451; Celsius</option>
+          <option value="fahrenheit">&#8457; Fahrenheit</option>
+          <option value="kelvin">&#8490; Kelvin</option>
+        </select>
+      </div>
+      <div>
+        <label for="toUnitSelect">Ke Unit:</label>
+        <select id="toUnitSelect">
+          <option value="celsius">&#8451; Celsius</option>
+          <option value="fahrenheit">&#8457; Fahrenheit</option>
+          <option value="kelvin">&#8490; Kelvin</option>
+        </select>
+      </div>
+      <button type="submit" id="submitButton">Konversi</button>
+      <p id="result"></p>
+    </form>
+    <script src="script.js"></script>
+  </body>
+</html>
